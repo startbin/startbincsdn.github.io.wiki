@@ -1,6 +1,7 @@
+Stars永恒CSDN博客
 Welcome to the startbincsdn.github.io wiki!
 ------------------------------------------
-Stars永恒CSDN博客
+
 Python 是一门高级的，面向对象的，解释性，脚本语言。
 	主要特点：
 1、	学习成本低
